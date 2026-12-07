@@ -1,0 +1,281 @@
+train_pct,seed,questions,selected,n_train,n_test
+60,42,3,"A4_Score, A9_Score, A10_Score",174,116
+60,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,42,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,43,3,"A3_Score, A4_Score, A9_Score",174,116
+60,43,5,"A1_Score, A3_Score, A4_Score, A6_Score, A9_Score",174,116
+60,43,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score",174,116
+60,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,44,3,"A1_Score, A4_Score, A9_Score",174,116
+60,44,5,"A1_Score, A4_Score, A5_Score, A6_Score, A9_Score",174,116
+60,44,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",174,116
+60,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,45,3,"A4_Score, A9_Score, A10_Score",174,116
+60,45,5,"A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",174,116
+60,45,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",174,116
+60,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,46,3,"A8_Score, A9_Score, A10_Score",174,116
+60,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,47,3,"A4_Score, A6_Score, A9_Score",174,116
+60,47,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,47,7,"A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,48,3,"A4_Score, A9_Score, A10_Score",174,116
+60,48,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,49,3,"A4_Score, A8_Score, A10_Score",174,116
+60,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",174,116
+60,49,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,50,3,"A4_Score, A8_Score, A9_Score",174,116
+60,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",174,116
+60,50,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",174,116
+60,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+60,51,3,"A4_Score, A9_Score, A10_Score",174,116
+60,51,5,"A1_Score, A4_Score, A6_Score, A9_Score, A10_Score",174,116
+60,51,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",174,116
+60,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",174,116
+65,42,3,"A4_Score, A9_Score, A10_Score",188,102
+65,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,42,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,43,3,"A1_Score, A4_Score, A9_Score",188,102
+65,43,5,"A1_Score, A4_Score, A6_Score, A8_Score, A9_Score",188,102
+65,43,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,44,3,"A1_Score, A4_Score, A9_Score",188,102
+65,44,5,"A1_Score, A3_Score, A4_Score, A6_Score, A9_Score",188,102
+65,44,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score",188,102
+65,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,45,3,"A4_Score, A9_Score, A10_Score",188,102
+65,45,5,"A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",188,102
+65,45,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,46,3,"A4_Score, A8_Score, A9_Score",188,102
+65,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,47,3,"A4_Score, A6_Score, A9_Score",188,102
+65,47,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,47,7,"A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,48,3,"A4_Score, A9_Score, A10_Score",188,102
+65,48,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,49,3,"A4_Score, A8_Score, A10_Score",188,102
+65,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",188,102
+65,49,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,50,3,"A4_Score, A8_Score, A9_Score",188,102
+65,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",188,102
+65,50,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",188,102
+65,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+65,51,3,"A4_Score, A9_Score, A10_Score",188,102
+65,51,5,"A3_Score, A4_Score, A6_Score, A9_Score, A10_Score",188,102
+65,51,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",188,102
+65,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",188,102
+70,42,3,"A4_Score, A9_Score, A10_Score",203,87
+70,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,42,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,43,3,"A4_Score, A8_Score, A9_Score",203,87
+70,43,5,"A1_Score, A4_Score, A6_Score, A8_Score, A9_Score",203,87
+70,43,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,44,3,"A4_Score, A6_Score, A9_Score",203,87
+70,44,5,"A1_Score, A4_Score, A5_Score, A6_Score, A9_Score",203,87
+70,44,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,45,3,"A4_Score, A9_Score, A10_Score",203,87
+70,45,5,"A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",203,87
+70,45,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,46,3,"A4_Score, A8_Score, A9_Score",203,87
+70,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,47,3,"A4_Score, A6_Score, A8_Score",203,87
+70,47,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,47,7,"A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,48,3,"A4_Score, A9_Score, A10_Score",203,87
+70,48,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,49,3,"A4_Score, A8_Score, A9_Score",203,87
+70,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",203,87
+70,49,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,50,3,"A4_Score, A8_Score, A9_Score",203,87
+70,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",203,87
+70,50,7,"A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",203,87
+70,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+70,51,3,"A4_Score, A9_Score, A10_Score",203,87
+70,51,5,"A3_Score, A4_Score, A6_Score, A9_Score, A10_Score",203,87
+70,51,7,"A1_Score, A3_Score, A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",203,87
+70,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",203,87
+75,42,3,"A4_Score, A6_Score, A9_Score",217,73
+75,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,42,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,43,3,"A1_Score, A4_Score, A9_Score",217,73
+75,43,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",217,73
+75,43,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,44,3,"A4_Score, A6_Score, A9_Score",217,73
+75,44,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,44,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,45,3,"A4_Score, A9_Score, A10_Score",217,73
+75,45,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,45,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,46,3,"A4_Score, A8_Score, A9_Score",217,73
+75,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,47,3,"A4_Score, A6_Score, A9_Score",217,73
+75,47,5,"A3_Score, A4_Score, A6_Score, A8_Score, A9_Score",217,73
+75,47,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,48,3,"A4_Score, A9_Score, A10_Score",217,73
+75,48,5,"A3_Score, A4_Score, A6_Score, A9_Score, A10_Score",217,73
+75,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,49,3,"A4_Score, A8_Score, A10_Score",217,73
+75,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",217,73
+75,49,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,50,3,"A4_Score, A8_Score, A9_Score",217,73
+75,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",217,73
+75,50,7,"A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+75,51,3,"A4_Score, A9_Score, A10_Score",217,73
+75,51,5,"A1_Score, A4_Score, A6_Score, A9_Score, A10_Score",217,73
+75,51,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",217,73
+75,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",217,73
+80,42,3,"A4_Score, A6_Score, A9_Score",232,58
+80,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,42,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,43,3,"A4_Score, A9_Score, A10_Score",232,58
+80,43,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,43,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,44,3,"A4_Score, A9_Score, A10_Score",232,58
+80,44,5,"A4_Score, A5_Score, A6_Score, A9_Score, A10_Score",232,58
+80,44,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,45,3,"A4_Score, A9_Score, A10_Score",232,58
+80,45,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,45,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,46,3,"A4_Score, A8_Score, A9_Score",232,58
+80,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,47,3,"A4_Score, A6_Score, A8_Score",232,58
+80,47,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,47,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,48,3,"A4_Score, A9_Score, A10_Score",232,58
+80,48,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,49,3,"A4_Score, A9_Score, A10_Score",232,58
+80,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",232,58
+80,49,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,50,3,"A4_Score, A8_Score, A9_Score",232,58
+80,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",232,58
+80,50,7,"A3_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+80,51,3,"A4_Score, A9_Score, A10_Score",232,58
+80,51,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",232,58
+80,51,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",232,58
+80,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",232,58
+85,42,3,"A4_Score, A8_Score, A9_Score",246,44
+85,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,42,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,43,3,"A4_Score, A8_Score, A9_Score",246,44
+85,43,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,43,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,44,3,"A4_Score, A9_Score, A10_Score",246,44
+85,44,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,44,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,45,3,"A4_Score, A9_Score, A10_Score",246,44
+85,45,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,45,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,46,3,"A4_Score, A9_Score, A10_Score",246,44
+85,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,47,3,"A4_Score, A9_Score, A10_Score",246,44
+85,47,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,47,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,48,3,"A4_Score, A9_Score, A10_Score",246,44
+85,48,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,49,3,"A4_Score, A9_Score, A10_Score",246,44
+85,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",246,44
+85,49,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,50,3,"A4_Score, A8_Score, A9_Score",246,44
+85,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",246,44
+85,50,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+85,51,3,"A4_Score, A9_Score, A10_Score",246,44
+85,51,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,51,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",246,44
+85,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",246,44
+90,42,3,"A4_Score, A9_Score, A10_Score",261,29
+90,42,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,42,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,42,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,43,3,"A4_Score, A8_Score, A9_Score",261,29
+90,43,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",261,29
+90,43,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,43,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,44,3,"A4_Score, A9_Score, A10_Score",261,29
+90,44,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,44,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,44,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,45,3,"A4_Score, A6_Score, A9_Score",261,29
+90,45,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,45,7,"A1_Score, A4_Score, A5_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,45,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,46,3,"A4_Score, A9_Score, A10_Score",261,29
+90,46,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,46,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,46,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,47,3,"A4_Score, A9_Score, A10_Score",261,29
+90,47,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,47,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,47,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,48,3,"A4_Score, A9_Score, A10_Score",261,29
+90,48,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,48,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,48,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,49,3,"A4_Score, A9_Score, A10_Score",261,29
+90,49,5,"A1_Score, A4_Score, A8_Score, A9_Score, A10_Score",261,29
+90,49,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,49,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,50,3,"A4_Score, A8_Score, A9_Score",261,29
+90,50,5,"A3_Score, A4_Score, A8_Score, A9_Score, A10_Score",261,29
+90,50,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,50,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
+90,51,3,"A4_Score, A9_Score, A10_Score",261,29
+90,51,5,"A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,51,7,"A1_Score, A3_Score, A4_Score, A6_Score, A8_Score, A9_Score, A10_Score",261,29
+90,51,10,"A1_Score, A2_Score, A3_Score, A4_Score, A5_Score, A6_Score, A7_Score, A8_Score, A9_Score, A10_Score",261,29
